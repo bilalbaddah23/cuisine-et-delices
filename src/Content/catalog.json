@@ -1,0 +1,50 @@
+{
+  "brand": "Cuisine et Delices",
+  "products": [
+    {
+      "title": "Strawberry Jam (Jar) \u2013 Cuisine et Delices",
+      "url": "https://madebynaturelb.com/shop/strawberry-jam-jar-cuisine-et-delices/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2889176208-scaled.jpg",
+      "price": "4.00",
+      "file": "strawberry-jam-jar-cuisine-et-delices.jpg"
+    },
+    {
+      "title": "Pizza Sauce (Jar) \u2013 Cuisine et Delices",
+      "url": "https://madebynaturelb.com/shop/pizza-sauce-jar-cuisine-et-delices/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2889266268-scaled.jpg",
+      "price": "3.00",
+      "file": "pizza-sauce-jar-cuisine-et-delices.jpg"
+    },
+    {
+      "title": "Pasta Sauce (Jar) \u2013 Cuisine et Delices",
+      "url": "https://madebynaturelb.com/shop/pasta-sauce-jar-cuisine-et-delices/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3515295950-scaled.jpg",
+      "price": "4.00",
+      "file": "pasta-sauce-jar-cuisine-et-delices.jpg"
+    },
+    {
+      "title": "Tomato Salsa Dip (Jar) \u2013 Cuisine et Delices",
+      "url": "https://madebynaturelb.com/shop/tomato-salsa-dip-jar-cuisine-et-delices/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2889264631.jpg",
+      "price": "3.00",
+      "file": "tomato-salsa-dip-jar-cuisine-et-delices.jpg"
+    },
+    {
+      "title": "Pasta Chili Sauce (Jar) \u2013 Cuisine et Delices",
+      "url": "https://madebynaturelb.com/shop/pasta-chili-sauce-jar-cuisine-et-delices/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2889244738-1-scaled.jpg",
+      "price": "2.50",
+      "file": "pasta-chili-sauce-jar-cuisine-et-delices.jpg"
+    },
+    {
+      "title": "Orange Jam (Jar) \u2013 Cuisine et Delices",
+      "url": "https://madebynaturelb.com/shop/orange-jam-jar-cuisine-et-delices/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2883736923-1-scaled.jpg",
+      "price": "2.50",
+      "file": "orange-jam-jar-cuisine-et-delices.jpg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=cuisine-et-delices-2"
+}
